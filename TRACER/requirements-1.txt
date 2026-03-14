@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+aiohttp
+holehe
+sherlock-project
+pydantic
